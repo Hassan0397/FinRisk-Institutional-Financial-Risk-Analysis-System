@@ -87,6 +87,8 @@ The central hub after login. It displays total portfolio value, total unrealized
 
 ![Portfolio page 2](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/CreatePortfolio_fullpage.png)
 
+![Alt text](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/PortfolioIsCreated.png)
+
 A grid view of all user portfolios. Includes a modal to create new portfolios (with base currency selection) and quick-delete actions via a confirmation dialog.
 
 ### 6. Portfolio Detail Page (`/portfolios/:id`)
