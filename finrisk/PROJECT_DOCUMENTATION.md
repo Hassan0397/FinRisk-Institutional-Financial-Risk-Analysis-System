@@ -76,6 +76,9 @@ Secure authentication pages with real-time password strength validation. If an u
 A secure account recovery flow. Since FinRisk is self-hosted without an SMTP email server by default, it prints the secure reset URL directly to the server terminal for local development.
 
 ### 4. Dashboard Home (`/dashboard`)
+
+![Dashboard](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/Dashboard_fullpage.png "Dashboard Page")
+
 The central hub after login. It displays total portfolio value, total unrealized P/L, and a quick view of the user's portfolios. It also features empty states that guide new users to create their first portfolio.
 
 ### 5. Portfolios Page (`/portfolios`)
