@@ -62,6 +62,11 @@ Furthermore, modern SaaS risk platforms present three major risks to users:
 The marketing front door. It features a high-conversion hero section with a product mockup, a "Bento Box" style feature grid, a pricing section, an FAQ accordion, and call-to-action banners. It is fully responsive and uses subtle animations (fade-ups, floating badges).
 
 ### 2. Login & Registration (`/login`, `/register`)
+
+![SignIn](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/SignIn_fullpage.png)
+
+![Signup](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/SignUp_fullpage.png)
+
 Secure authentication pages with real-time password strength validation. If an unauthenticated user tries to access the dashboard, they are redirected here.
 
 ### 3. Forgot/Reset Password (`/forgot-password`, `/reset-password`)
