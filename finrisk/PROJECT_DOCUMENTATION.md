@@ -178,9 +178,8 @@ By combining rigorous mathematics (Cornish-Fisher VaR, correlated Monte Carlo si
 
 It is packaged as a fully self-hosted, source-code product, meaning buyers get a lifetime license, complete data privacy, and zero recurring SaaS fees. It is the perfect solution for developers, boutique financial firms, or individuals looking to own a piece of institutional-grade financial technology.
 
-**Developer**
-
-hassan Subhani
+## Developer
+Hassan Subhani
 
 **Contact me**
 
