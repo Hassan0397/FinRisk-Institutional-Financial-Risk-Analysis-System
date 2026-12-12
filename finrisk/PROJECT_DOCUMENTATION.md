@@ -92,6 +92,15 @@ The central hub after login. It displays total portfolio value, total unrealized
 A grid view of all user portfolios. Includes a modal to create new portfolios (with base currency selection) and quick-delete actions via a confirmation dialog.
 
 ### 6. Portfolio Detail Page (`/portfolios/:id`)
+
+![InPortFolio](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/InPortfolio.png)
+
+![UploadSection](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/PortfolioUploadSection_fullpage.png)
+
+![AdddataPortFolio](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/DataAddOnPortfolio_fullpage.png)
+
+![PortfolioOverview](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/PortfolioOverview_fullpage.png)
+
 The command center for a specific portfolio. It includes:
 *   **Header:** Displays total cost, market value, and P/L.
 *   **Overview Tab:** Quick-action cards (Risk, Simulation, Reports) and a detailed Holdings Table showing quantities, purchase prices, current prices, and weights.
