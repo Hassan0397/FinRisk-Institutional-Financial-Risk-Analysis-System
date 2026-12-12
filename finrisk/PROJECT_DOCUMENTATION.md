@@ -56,6 +56,9 @@ Furthermore, modern SaaS risk platforms present three major risks to users:
 ## 6. Application Pages (Detailed Breakdown)
 
 ### 1. Landing Page (`/`)
+
+**![Landing Page preview](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/FinRisk_fullpage.png)**
+
 The marketing front door. It features a high-conversion hero section with a product mockup, a "Bento Box" style feature grid, a pricing section, an FAQ accordion, and call-to-action banners. It is fully responsive and uses subtle animations (fade-ups, floating badges).
 
 ### 2. Login & Registration (`/login`, `/register`)
