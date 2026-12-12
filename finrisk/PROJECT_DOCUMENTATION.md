@@ -82,6 +82,9 @@ A secure account recovery flow. Since FinRisk is self-hosted without an SMTP ema
 The central hub after login. It displays total portfolio value, total unrealized P/L, and a quick view of the user's portfolios. It also features empty states that guide new users to create their first portfolio.
 
 ### 5. Portfolios Page (`/portfolios`)
+
+![Portfolio](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/Portfolio_fullpage.png "PortFolio Page")
+
 A grid view of all user portfolios. Includes a modal to create new portfolios (with base currency selection) and quick-delete actions via a confirmation dialog.
 
 ### 6. Portfolio Detail Page (`/portfolios/:id`)
