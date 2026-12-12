@@ -107,6 +107,9 @@ The command center for a specific portfolio. It includes:
 *   **Import Data Tab:** Two drag-and-drop CSV upload panels (Holdings and Price History) with inline error validation.
 
 ### 7. Risk Analysis Page (`/risk` & `/portfolios/:id/risk`)
+
+![Risk Analysis](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/RiskAnalysis_fullpage.png)
+
 The visual analytics page. Users adjust parameters (Confidence: 95%/99%, Horizon: 1/5/10 days, Method: Historical/Parametric) and instantly see:
 *   KPI cards for VaR and CVaR (in dollars and percentages).
 *   A Risk Contribution bar chart showing which asset drives volatility.
