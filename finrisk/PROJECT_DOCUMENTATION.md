@@ -117,15 +117,24 @@ The visual analytics page. Users adjust parameters (Confidence: 95%/99%, Horizon
 *   A detailed data table with Risk/Weight ratio badges.
 
 ### 8. Monte Carlo Simulation (`/simulation` & `/portfolios/:id/simulation`)
+
+![Simulation](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/Simulation_fullpage.png)
+
 Users configure simulation parameters (Days, Number of Paths, Starting Value, Random Seed) and run the engine. The page displays:
 *   A **Fan Chart** (Area chart) showing the 50th percentile median path and the 5th/95th percentile outer bands.
 *   A Percentile Summary table showing exact ending values and returns.
 *   Footer stats for Expected Value, Probability of Loss, and Simulated VaR.
 
 ### 9. Reports Page (`/reports` & `/portfolios/:id/reports`)
+
+![Report](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/Reports.png)
+
 Features a split layout. On the left is a Live Document Preview (using an iframe to isolate the report's CSS). On the right is an Export panel with buttons to download the PDF (via a native browser download) or download the HTML file.
 
 ### 10. Settings Page (`/settings`)
+
+![Settings](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/Setting%20Page.png)
+
 Allows users to update their profile name (which instantly updates the topbar via React Context) and change their password. Changing the password automatically logs the user out of all devices for security.
 
 ---
@@ -168,3 +177,11 @@ Allows users to update their profile name (which instantly updates the topbar vi
 By combining rigorous mathematics (Cornish-Fisher VaR, correlated Monte Carlo simulations) with modern software architecture (React, FastAPI, PostgreSQL), FinRisk delivers a tool that is not only visually stunning but mathematically accurate and deeply secure. 
 
 It is packaged as a fully self-hosted, source-code product, meaning buyers get a lifetime license, complete data privacy, and zero recurring SaaS fees. It is the perfect solution for developers, boutique financial firms, or individuals looking to own a piece of institutional-grade financial technology.
+
+**Developer**
+
+hassan Subhani
+
+**Contact me**
+
+hassansubhani822@gmail.com
