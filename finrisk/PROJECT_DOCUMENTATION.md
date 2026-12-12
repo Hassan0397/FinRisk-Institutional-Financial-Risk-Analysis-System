@@ -70,6 +70,9 @@ The marketing front door. It features a high-conversion hero section with a prod
 Secure authentication pages with real-time password strength validation. If an unauthenticated user tries to access the dashboard, they are redirected here.
 
 ### 3. Forgot/Reset Password (`/forgot-password`, `/reset-password`)
+
+![Reset Password](https://github.com/Hassan0397/FinRisk-Institutional-Financial-Risk-Analysis-System/blob/main/finrisk/Pages%20ScreenShot/ResetPassword_fullpage.png)
+
 A secure account recovery flow. Since FinRisk is self-hosted without an SMTP email server by default, it prints the secure reset URL directly to the server terminal for local development.
 
 ### 4. Dashboard Home (`/dashboard`)
